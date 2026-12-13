@@ -1,6 +1,3 @@
-[server]
-port = 8510
-
 [client]
 toolbarMode = "minimal"
 

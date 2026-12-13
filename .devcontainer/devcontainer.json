@@ -22,12 +22,12 @@
     "server": "streamlit run streamlit/app.py --server.enableCORS false --server.enableXsrfProtection false"
   },
   "portsAttributes": {
-    "8510": {
+    "8501": {
       "label": "Application",
       "onAutoForward": "openPreview"
     }
   },
   "forwardPorts": [
-    8510
+    8501
   ]
 }

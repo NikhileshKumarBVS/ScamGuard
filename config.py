@@ -15,6 +15,13 @@ load_dotenv(PROJECT_ROOT / ".env")
 
 # API Configuration
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
+if not GEMINI_API_KEY:
+    # Hosted deployments (e.g. Streamlit Community Cloud) provide keys via st.secrets
+    try:
+        import streamlit as st
+        GEMINI_API_KEY = st.secrets.get("GEMINI_API_KEY")
+    except Exception:
+        pass
 
 # LLM Settings
 DEFAULT_MODEL = os.getenv("DEFAULT_MODEL", "gemini-3.5-flash-lite")

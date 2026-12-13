@@ -49,7 +49,16 @@ def get_detector() -> ScamDetector:
     return ScamDetector()
 
 
-detector = get_detector()
+try:
+    detector = get_detector()
+except ValueError as e:
+    st.error(
+        "**Gemini API key not found.** Add `GEMINI_API_KEY` to a `.env` file in the project folder "
+        "when running locally, or to the app's **Secrets** when deployed on Streamlit Cloud.",
+        icon=":material/key_off:",
+    )
+    st.caption(f"Details: {e}")
+    st.stop()
 
 if "history" not in st.session_state:
     st.session_state.history = []
