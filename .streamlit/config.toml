@@ -1,0 +1,27 @@
+[server]
+port = 8510
+
+[client]
+toolbarMode = "minimal"
+
+# ScamGuard theme: dark navy with a teal "shield" accent
+[theme]
+base = "dark"
+primaryColor = "#2DD4BF"
+backgroundColor = "#0B1220"
+secondaryBackgroundColor = "#131C2E"
+textColor = "#E2E8F0"
+linkColor = "#5EEAD4"
+borderColor = "#1F2A40"
+showWidgetBorder = true
+baseRadius = "0.75rem"
+buttonRadius = "0.6rem"
+font = "sans-serif"
+headingFontWeights = [800, 700, 600, 600, 600, 600]
+dataframeHeaderBackgroundColor = "#1A2438"
+chartCategoricalColors = ["#2DD4BF", "#F87171", "#FBBF24", "#818CF8"]
+
+[theme.sidebar]
+backgroundColor = "#0F1729"
+secondaryBackgroundColor = "#17223A"
+borderColor = "#1F2A40"
